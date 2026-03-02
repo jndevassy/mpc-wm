@@ -1,0 +1,107 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch model weights
+*.pth
+*.pt
+*.pth.tar
+*.ckpt
+checkpoints/
+weights/
+saved_models/
+# Note: Source code in models/ directories is tracked (they contain .py files)
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (ignore large data files, but allow directory structure)
+data/*.h5
+data/*.hdf5
+data/*.npy
+data/*.npz
+data/memory/*.faiss
+data/memory/*.meta
+data/memory/*.index
+datasets/
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Logs
+logs/
+tensorboard/
+wandb/
+*.log
+
+# Memory indices (FAISS)
+indices/
+*.faiss
+# Note: data/memory/*.index already covered in Data files section
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Experiments
+experiments/
+runs/
+outputs/
+results/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+*.cache
+
+# Hugging Face cache (typically in user home, handled by datasets library)
+.cache/
+
+# Docker
+# (logs already covered in Logs section above)
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json

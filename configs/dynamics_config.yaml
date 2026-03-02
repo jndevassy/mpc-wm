@@ -1,0 +1,25 @@
+# Dynamics Head Configuration
+
+model:
+  latent_dim: 1408  # V-JEPA2 ViT-Giant embedding dimension
+  num_actions: 4
+  model_dim: 256
+  num_layers: 2
+  num_heads: 4
+  ffn_dim: 512
+  dropout: 0.1
+
+training:
+  num_epochs: 10
+  batch_size: 32
+  learning_rate: 1e-4
+  weight_decay: 1e-6
+  lambda_decay: 0.5  # Exponential decay for multi-step loss
+  sequence_length: 5  # K steps
+  gradient_clip: 1.0
+
+data:
+  split: "train"
+  stride: 1
+  pre_encode: true
+

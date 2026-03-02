@@ -1,0 +1,24 @@
+# MPC Planner Configuration
+
+planner:
+  type: "latent_mpc"  # 'latent_mpc' or 'td_mpc'
+  horizon: 5  # H
+  num_samples: 100  # N
+  device: "cuda"
+
+cost:
+  alpha: 1.0  # Goal cost weight
+  beta: 1.0   # Memory cost weight
+  memory_mode: "combined"  # 'attractive', 'repulsive', or 'combined'
+
+cem:
+  enabled: false
+  steps: 10
+  topk: 10
+
+td_mpc:
+  temperature: 0.5
+  num_iterations: 6
+  momentum: 0.1
+  discount: 0.99
+

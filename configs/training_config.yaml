@@ -1,0 +1,26 @@
+# Training Configuration
+
+training:
+  mode: "latent_mpc"  # 'latent_mpc' or 'td_mpc'
+  gamma: 0.99
+  tau: 0.005
+
+perception:
+  model_name: "vit_giant"  # 'vit_large', 'vit_huge', 'vit_giant', 'vit_giant_384'
+  img_size: 256
+  pretrained: true
+
+goal_encoder:
+  clip_model_name: "ViT-B/32"
+  category_vocab_size: null  # Set if using category goals
+  category_embed_dim: 128
+
+memory:
+  use_faiss: true
+  max_size: null  # None = unlimited
+  embedding_mode: "identity"  # 'identity', 'mlp', or 'projection'
+
+evaluation:
+  rollout_samples: 100
+  control_episodes: 50
+

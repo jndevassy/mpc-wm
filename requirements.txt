@@ -1,0 +1,41 @@
+# Core
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+pyyaml>=6.0
+
+# Vision models
+timm>=0.9.0
+einops>=0.7.0  # Required for V-JEPA 2
+
+# CLIP support
+openai-clip
+
+# Vector search
+faiss-cpu  # Use faiss-gpu if GPU available
+
+# Language layer dependencies
+sentence-transformers>=2.2.0
+
+# Data handling
+pillow>=9.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+opencv-python>=4.5.0
+yt-dlp==2025.10.22
+datasets>=2.14.0  # For Hugging Face datasets (hab3_episodes)
+h5py>=3.8.0  # For storing pre-encoded latent episodes
+
+# Training utilities
+pytorch-lightning>=2.0.0
+wandb  # Optional: for experiment tracking
+
+# Utilities
+tqdm
+matplotlib
+seaborn
+
+# Development
+black
+flake8
+pytest
